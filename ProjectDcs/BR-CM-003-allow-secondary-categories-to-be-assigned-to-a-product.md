@@ -36,6 +36,10 @@ Woocommerce (and Square?) handles sub categories. Generating the catalogues woul
 
 ## Relationships
 
+**Tests:** UAT-CM-001
+
+**Use Cases:** `ksf_FA_CodeMaster/ProjectDcs/UC-CM-001-product-master-data.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

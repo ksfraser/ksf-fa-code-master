@@ -22,6 +22,10 @@ Only downside is if there are plugin/add-ons that use the stock_id field, those 
 
 ## Relationships
 
+**Tests:** UAT-CM-002
+
+**Use Cases:** `ksf_FA_CodeMaster/ProjectDcs/UC-CM-004-stock-id-search-and-replace.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

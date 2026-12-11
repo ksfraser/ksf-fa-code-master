@@ -1,6 +1,6 @@
 # UC-CM-006 — Enhance native Items display - on order
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000042
+@BABOK Related: UC-CM-006, BR-CM-004
 Status: Imported (new / open) — needs review
 Module: ksf_FA_CodeMaster
 Imported as: Use Case (Mantis type: IDEA)

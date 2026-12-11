@@ -1,6 +1,6 @@
 # UC-CM-004 — Stock_ID search and replace
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000029
+@BABOK Related: UC-CM-004, BR-CM-002
 Status: Imported (new / open) — needs review
 Module: ksf_FA_CodeMaster
 Imported as: Use Case (Mantis type: IDEA)

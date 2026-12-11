@@ -1,6 +1,6 @@
 # UC-CM-007 — Enhanced CLONE product - Clone secondary details
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0002808
+@BABOK Related: UC-CM-007, BR-CM-004
 Status: Imported (new / open) — needs review
 Module: ksf_FA_CodeMaster
 Imported as: Use Case (Mantis type: IDEA)
